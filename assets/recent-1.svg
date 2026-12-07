@@ -14,7 +14,7 @@
     <circle cx="36" cy="31" r="6" fill="#dea584" class="live"/>
     <text x="54" y="38" class="n">LiveCraft</text>
     <text x="54" y="60" class="d">Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and …</text>
-    <text x="1168" y="38" text-anchor="end" class="m">pushed 5 Dec 2026</text>
-    <text x="1168" y="60" text-anchor="end" class="m">Rust · ★ 9</text>
+    <text x="1168" y="38" text-anchor="end" class="m">pushed 6 Dec 2026</text>
+    <text x="1168" y="60" text-anchor="end" class="m">Rust · ★ 10</text>
   </g>
 </svg>
