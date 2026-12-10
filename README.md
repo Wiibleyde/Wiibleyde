@@ -86,7 +86,7 @@
   <a href="https://marketplace.visualstudio.com/items?itemName=NathanBonnell.stream-guard"><img src="./assets/project-streamguard.svg" width="49%" alt="StreamGuard — StreamGuard — a VS Code extension that visually masks sensitive code during live streams using non-destructive editor decorations. Toggleable and configurable with comment tokens, file/folder globs, and a custom decoration color." /></a>
   <a href="https://wiibleyde.github.io/LiveCraft/"><img src="./assets/project-livecraft.svg" width="49%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
   <a href="https://github.com/Wiibleyde/Eve"><img src="./assets/project-eve.svg" width="49%" alt="Eve — Extraterrestrial Vegetation Evaluator, a discord bot made in TypeScript who&#x27;s doing a lot of things" /></a>
-  <a href="https://wikiguessr.bonnell.fr"><img src="./assets/project-wikiguessr.svg" width="49%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
+  <a href="https://wikiguessr.wiibleyde.dev"><img src="./assets/project-wikiguessr.svg" width="49%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
   <a href="https://nathan.bonnell.fr"><img src="./assets/project-portfolio.svg" width="49%" alt="Portfolio — Portfolio of Wiibleyde." /></a>
   <a href="https://github.com/Wiibleyde/TheSmallestLittleThing"><img src="./assets/project-thesmallestlittlething.svg" width="49%" alt="TheSmallestLittleThing — Here&#x27;s a silly Github repo that tries to make a Docker image that counts from 1 to 10000, all as light as possible!" /></a>
 </p>
@@ -103,11 +103,11 @@
 <img src="./assets/title-activity.svg" width="100%" alt="Activity" />
 
 <!-- recent:start -->
-<a href="https://github.com/Wiibleyde/FastScreenShot"><img src="./assets/recent-1.svg" width="100%" alt="FastScreenShot — F12 game screenshots for Windows, Steam-style. ~200 KB, no injection." /></a>
-<a href="https://github.com/Wiibleyde/LiveCraft"><img src="./assets/recent-2.svg" width="100%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
-<a href="https://github.com/Wiibleyde/TwitchOverlay"><img src="./assets/recent-3.svg" width="100%" alt="TwitchOverlay — Overlays OBS Twitch multi-chaînes (EventSub, thèmes, dashboard sécurisé)" /></a>
-<a href="https://github.com/Wiibleyde/DevDocker"><img src="./assets/recent-4.svg" width="100%" alt="DevDocker" /></a>
-<a href="https://github.com/Wiibleyde/Eve"><img src="./assets/recent-5.svg" width="100%" alt="Eve — Extraterrestrial Vegetation Evaluator, a discord bot made in TypeScript who&#x27;s doing a lot of things" /></a>
+<a href="https://github.com/Wiibleyde/WikiGuessr"><img src="./assets/recent-1.svg" width="100%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
+<a href="https://github.com/Wiibleyde/FastScreenShot"><img src="./assets/recent-2.svg" width="100%" alt="FastScreenShot — F12 game screenshots for Windows, Steam-style. ~200 KB, no injection." /></a>
+<a href="https://github.com/Wiibleyde/LiveCraft"><img src="./assets/recent-3.svg" width="100%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
+<a href="https://github.com/Wiibleyde/TwitchOverlay"><img src="./assets/recent-4.svg" width="100%" alt="TwitchOverlay — Overlays OBS Twitch multi-chaînes (EventSub, thèmes, dashboard sécurisé)" /></a>
+<a href="https://github.com/Wiibleyde/DevDocker"><img src="./assets/recent-5.svg" width="100%" alt="DevDocker" /></a>
 <!-- recent:end -->
 
 <br />
