@@ -11,9 +11,9 @@
     @keyframes sh { 0% { transform: translateX(-700px); } 60%,100% { transform: translateX(700px); } }
   </style>
   <defs>
-    <radialGradient id="rg"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rg"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
     <linearGradient id="bd" x1="0" y1="0" x2="590" y2="250" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a78bfa" stop-opacity=".8"/><stop offset=".45" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/>
+      <stop stop-color="#22d3ee" stop-opacity=".8"/><stop offset=".45" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
@@ -26,11 +26,11 @@
     <rect class="sh" x="0" y="0" width="220" height="250" fill="url(#shine)" transform="skewX(-20)"/>
   </g>
   <rect x="1" y="1" width="588" height="248" rx="18" stroke="url(#bd)" stroke-width="1.5"/>
-  <rect x="32" y="32" width="48" height="48" rx="12" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/>
-  <text x="56" y="65" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-weight="800" font-size="22" fill="#a78bfa">SG</text>
+  <rect x="32" y="32" width="48" height="48" rx="12" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".5"/>
+  <text x="56" y="65" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-weight="800" font-size="22" fill="#22d3ee">SG</text>
   <text x="96" y="60" class="t">StreamGuard</text>
   <text x="97" y="82" class="meta">★ 2 · pushed 23 Feb 2026</text>
-  <rect x="388" y="36" width="170" height="28" rx="14" fill="#a78bfa" fill-opacity=".12"/><text x="473.0" y="55" text-anchor="middle" class="bdg" fill="#a78bfa">↗ visualstudio.com</text>
+  <rect x="388" y="36" width="170" height="28" rx="14" fill="#22d3ee" fill-opacity=".12"/><text x="473.0" y="55" text-anchor="middle" class="bdg" fill="#22d3ee">↗ visualstudio.com</text>
   <text x="32" y="122" class="desc">StreamGuard — a VS Code extension that visually masks sensitive code</text><text x="32" y="148" class="desc">during live streams using non-destructive editor decorations.</text><text x="32" y="174" class="desc">Toggleable and configurable with comment tokens, file/folder …</text>
   <rect x="32" y="196" width="116" height="30" rx="15" fill="#3178c6" fill-opacity=".12" stroke="#3178c6" stroke-opacity=".45"/><circle cx="47" cy="211" r="4.5" fill="#3178c6"/><text x="58" y="216" class="chip">TypeScript</text><rect x="158" y="196" width="59" height="30" rx="15" fill="#e6edf3" fill-opacity=".12" stroke="#e6edf3" stroke-opacity=".45"/><circle cx="173" cy="211" r="4.5" fill="#e6edf3"/><text x="184" y="216" class="chip">OBS</text><rect x="227" y="196" width="83" height="30" rx="15" fill="#9146ff" fill-opacity=".12" stroke="#9146ff" stroke-opacity=".45"/><circle cx="242" cy="211" r="4.5" fill="#9146ff"/><text x="253" y="216" class="chip">Twitch</text><rect x="320" y="196" width="91" height="30" rx="15" fill="#23a9f2" fill-opacity=".12" stroke="#23a9f2" stroke-opacity=".45"/><circle cx="335" cy="211" r="4.5" fill="#23a9f2"/><text x="346" y="216" class="chip">VS Code</text><rect x="421" y="196" width="108" height="30" rx="15" fill="#8b949e" fill-opacity=".12" stroke="#8b949e" stroke-opacity=".45"/><circle cx="436" cy="211" r="4.5" fill="#8b949e"/><text x="447" y="216" class="chip">extension</text>
 </svg>
