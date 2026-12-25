@@ -103,11 +103,11 @@
 <img src="./assets/title-activity.svg" width="100%" alt="Activity" />
 
 <!-- recent:start -->
-<a href="https://github.com/Wiibleyde/mimicmimicparty-back"><img src="./assets/recent-1.svg" width="100%" alt="mimicmimicparty-back — MimicMimicParty - back" /></a>
-<a href="https://github.com/Wiibleyde/mimicmimicparty"><img src="./assets/recent-2.svg" width="100%" alt="mimicmimicparty — MimicMimicParty : dépôt parent (front et back en submodules, stack de dev, docs communes)" /></a>
-<a href="https://github.com/Wiibleyde/mimicmimicparty-front"><img src="./assets/recent-3.svg" width="100%" alt="mimicmimicparty-front — MimicMimicParty - front" /></a>
-<a href="https://github.com/Wiibleyde/LiveCraft"><img src="./assets/recent-4.svg" width="100%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
-<a href="https://github.com/Wiibleyde/sabs"><img src="./assets/recent-5.svg" width="100%" alt="sabs" /></a>
+<a href="https://github.com/Wiibleyde/WikiGuessr"><img src="./assets/recent-1.svg" width="100%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
+<a href="https://github.com/Wiibleyde/mimicmimicparty-back"><img src="./assets/recent-2.svg" width="100%" alt="mimicmimicparty-back — MimicMimicParty - back" /></a>
+<a href="https://github.com/Wiibleyde/mimicmimicparty"><img src="./assets/recent-3.svg" width="100%" alt="mimicmimicparty — MimicMimicParty : dépôt parent (front et back en submodules, stack de dev, docs communes)" /></a>
+<a href="https://github.com/Wiibleyde/mimicmimicparty-front"><img src="./assets/recent-4.svg" width="100%" alt="mimicmimicparty-front — MimicMimicParty - front" /></a>
+<a href="https://github.com/Wiibleyde/LiveCraft"><img src="./assets/recent-5.svg" width="100%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
 <!-- recent:end -->
 
 <br />
