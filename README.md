@@ -1,124 +1,39 @@
-<a href="https://nathan.bonnell.fr">
-  <img src="./assets/header.svg" width="100%" alt="Nathan Bonnell — a.k.a. Wiibleyde — Fullstack Developer" />
-</a>
+# Nathan Bonnell
 
-<p align="center">
-  <a href="https://nathan.bonnell.fr"><img src="https://img.shields.io/badge/Portfolio-nathan.bonnell.fr-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nathan-bonnell-57736926a"><img src="https://img.shields.io/badge/LinkedIn-Nathan%20Bonnell-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/Wiibleyde"><img src="https://img.shields.io/badge/X-@Wiibleyde-f472b6?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Wiibleyde&label=views&color=34d399&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
-</p>
+I'm a full-stack developer in Bordeaux, France. I work on [Live Intelligence](https://www.orange-business.com/fr/solutions/data-ia-iot/live-intelligence), the generative AI platform of Orange Business, as an apprentice while I finish my master's degree at Ynov Campus.
 
-<br />
+In my own time I mostly build tools for live shows: video mixing, cameras and stage lighting, often for concerts that take place inside GTA V.
 
-<img src="./assets/title-about.svg" width="100%" alt="About me" />
+[Portfolio](https://nathan.bonnell.fr) | [LinkedIn](https://www.linkedin.com/in/nathan-bonnell-57736926a) | [Bluesky](https://bsky.app/profile/wiibleyde.bsky.social) | [X](https://twitter.com/Wiibleyde)
 
-<img src="./assets/about.svg" width="100%" alt="About me — about.ts code snippet" />
+<img src="./images/fivem-light-desk.jpg" width="1700" alt="A concert stage at night in GTA V, lit by purple beams and lasers, with the lighting desk open below: colour buttons, projectors, effects, screens and lasers.">
 
-<br />
+This is my lighting desk for FiveM concerts. It controls the lights, lasers, effects and screens on stage while the show is running. The code is private. JusteKal, [Waytostars](https://github.com/waytostars) and [FailyV](https://x.com/FailyV_GTARP) helped me with it.
 
-<img src="./assets/title-fivem.svg" width="100%" alt="FiveM development" />
+## LiveCraft
 
-<!-- fivem:start -->
-<a href="https://github.com/Wiibleyde?tab=repositories&q=fivem"><img src="./assets/fivem.svg" width="100%" alt="FiveM Developer — Developer on MindCity RP, Régie, Race Leaderboard, Camera scripts, NPC &amp; RP tools" /></a>
+<a href="https://wiibleyde.github.io/LiveCraft/"><img src="./images/livecraft.png" width="1600" alt="The LiveCraft window: a test card in preview, a welcome screen on air, and the input cards and audio mixer below."></a>
 
-<p align="center">
-  <a href="https://mindcity-rp.fr"><b>🎮 MindCity RP</b></a> ·
-  <b>Régie</b> <sub>🔒 private</sub> ·
-  <b>Race Leaderboard</b> <sub>🔒 private</sub> ·
-  <a href="https://github.com/Wiibleyde/Fivem-Cam-Script"><b>Cam Script</b></a> ·
-  <a href="https://github.com/Wiibleyde/Fivem-Regie-Camera-Script"><b>Régie Cameras</b></a> ·
-  <a href="https://github.com/Wiibleyde/Fivem-Npc-Script"><b>NPC Script</b></a> ·
-  <b>RP Server</b> <sub>🔒 private</sub>
-</p>
-<!-- fivem:end -->
+[LiveCraft](https://github.com/Wiibleyde/LiveCraft) is a free, open-source video mixer written in Rust, for people who would otherwise use vMix. You cut between cameras, files, web pages and network streams, then record or stream the result. It is in early alpha, and I'm looking for people to [try it with physical cameras and capture cards](https://github.com/Wiibleyde/LiveCraft/issues/new/choose).
 
-<br />
+## Other projects
 
-<img src="./assets/title-stack.svg" width="100%" alt="Tech stack" />
+- [Camdrop](https://github.com/Wiibleyde/obs-camdrop) turns a phone into an OBS camera from its browser, with no app to install. C++ and WebRTC.
+- [WikiGuessr](https://wikiguessr.wiibleyde.dev) is a daily game in French where you find the hidden Wikipedia article. TypeScript and React, [code here](https://github.com/Wiibleyde/WikiGuessr).
+- [Eve](https://github.com/Wiibleyde/Eve) is a Discord bot for music, quizzes, birthdays and Twitch alerts. Go.
+- [StreamGuard](https://marketplace.visualstudio.com/items?itemName=NathanBonnell.stream-guard) is a VS Code extension that hides sensitive lines while you stream. TypeScript, [code here](https://github.com/Wiibleyde/StreamGuard).
+- [FastScreenShot](https://github.com/Wiibleyde/FastScreenShot) takes game screenshots on Windows when you press F12. Rust.
 
-<table align="center">
-  <tr>
-    <td align="center" width="170"><b>🧬 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,go,py,lua,cs,kotlin,java&perline=8" alt="TypeScript, JavaScript, Go, Python, Lua, C#, Kotlin, Java" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎮 FiveM</b></td>
-    <td><img src="./assets/stack-fivem.svg" alt="FiveM, Lua, TypeScript, JavaScript, C#, React (NUI)" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎨 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&perline=8" alt="React, Next.js, Tailwind CSS, Vite, Three.js" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend & Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,bun,express,prisma,supabase,postgres,mongodb,sqlite&perline=8" alt="Node.js, Bun, Express, Prisma, Supabase, PostgreSQL, MongoDB, SQLite" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🚀 DevOps & Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,vercel,vscode,figma&perline=8" alt="Docker, GitHub Actions, Linux, Git, Vercel, VS Code, Figma" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🤖 AI & Agents</b></td>
-    <td><img src="./assets/stack-ai.svg" alt="Claude, Claude Code, GitHub Copilot, MCP, Ollama, OpenCode, Agent Skills" /></td>
-  </tr>
-</table>
+## FiveM
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Go_Fiber-00ACD7?style=flat-square&logo=go&logoColor=white" alt="Go Fiber" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
-  <img src="https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white" alt="Biome" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-    <img src="https://img.shields.io/badge/Discord_Bots-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord bots" />
-  <img src="https://img.shields.io/badge/CitizenFX-F40552?style=flat-square&logo=fivem&logoColor=white" alt="CitizenFX" />
-  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
-  <img src="https://img.shields.io/badge/vMix-1F6FEB?style=flat-square&logoColor=white" alt="vMix" />
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
-</p>
+I'm a developer on [MindCity RP](https://mindcity-rp.fr), a French roleplay server. I work on its Lua scripts, its in-game interfaces in Vue and its Symfony website.
 
-<br />
+I also published three scripts that any server can use:
 
-<img src="./assets/title-projects.svg" width="100%" alt="Featured projects" />
+- [Fivem-Cam-Script](https://github.com/Wiibleyde/Fivem-Cam-Script), a free camera for screenshots and videos
+- [Fivem-Regie-Camera-Script](https://github.com/Wiibleyde/Fivem-Regie-Camera-Script), to switch between fixed, travelling and drone cameras during a show
+- [Fivem-Npc-Script](https://github.com/Wiibleyde/Fivem-Npc-Script), to place characters that players can talk to
 
-<!-- featured:start -->
-<p align="center">
-  <a href="https://wiibleyde.github.io/LiveCraft/"><img src="./assets/project-livecraft.svg" width="49%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=NathanBonnell.stream-guard"><img src="./assets/project-streamguard.svg" width="49%" alt="StreamGuard — StreamGuard — a VS Code extension that visually masks sensitive code during live streams using non-destructive editor decorations. Toggleable and configurable with comment tokens, file/folder globs, and a custom decoration color." /></a>
-  <a href="https://github.com/Wiibleyde/Eve"><img src="./assets/project-eve.svg" width="49%" alt="Eve — Extraterrestrial Vegetation Evaluator, a discord bot made in TypeScript who&#x27;s doing a lot of things" /></a>
-  <a href="https://wikiguessr.wiibleyde.dev"><img src="./assets/project-wikiguessr.svg" width="49%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
-  <a href="https://nathan.bonnell.fr"><img src="./assets/project-portfolio.svg" width="49%" alt="Portfolio — Portfolio of Wiibleyde." /></a>
-  <a href="https://github.com/Wiibleyde/TheSmallestLittleThing"><img src="./assets/project-thesmallestlittlething.svg" width="49%" alt="TheSmallestLittleThing — Here&#x27;s a silly Github repo that tries to make a Docker image that counts from 1 to 10000, all as light as possible!" /></a>
-</p>
-<!-- featured:end -->
+## What I work with
 
-<br />
-
-<img src="./assets/title-stats.svg" width="100%" alt="By the numbers" />
-
-<img src="./assets/languages.svg" width="100%" alt="Primary language breakdown and stats across my public repositories" />
-
-<br />
-
-<img src="./assets/title-activity.svg" width="100%" alt="Activity" />
-
-<!-- recent:start -->
-<a href="https://github.com/Wiibleyde/mimicmimicparty-back"><img src="./assets/recent-1.svg" width="100%" alt="mimicmimicparty-back — MimicMimicParty - back" /></a>
-<a href="https://github.com/Wiibleyde/LiveCraft"><img src="./assets/recent-2.svg" width="100%" alt="LiveCraft — Open-source live video production software in Rust: mix cameras, NDI, SRT/RTMP, web pages and video calls; record, stream, replay and virtual sets. A free vMix alternative for Windows." /></a>
-<a href="https://github.com/Wiibleyde/wiibleyde-player"><img src="./assets/recent-3.svg" width="100%" alt="wiibleyde-player" /></a>
-<a href="https://github.com/Wiibleyde/flip7-score"><img src="./assets/recent-4.svg" width="100%" alt="flip7-score — Calculateur de points pour le jeu de cartes Flip 7. Projet personnel, sans lien avec l&#x27;éditeur." /></a>
-<a href="https://github.com/Wiibleyde/WikiGuessr"><img src="./assets/recent-5.svg" width="100%" alt="WikiGuessr — Trouverez-vous la page wiki du jour ?" /></a>
-<!-- recent:end -->
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wiibleyde/Wiibleyde/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wiibleyde/Wiibleyde/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/Wiibleyde/Wiibleyde/output/snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
-
-<br />
-<br />
-
-<img src="./assets/footer.svg" width="100%" alt="" />
+At work: .NET, React, TanStack, Docker, Kubernetes and ArgoCD. For my own projects I usually start with TypeScript and Bun, and pick Rust, Go or Lua when the project calls for it.
